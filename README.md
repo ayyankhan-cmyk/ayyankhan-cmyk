@@ -1,41 +1,51 @@
-
 Hey, I'm Ayyan 👋
 
 Computer Science Student | Aspiring AI Engineer
 
-Learning by building, practising, and solving problems.
+Learning, building, debugging, and improving — one project at a time.
 
 👨‍💻 About Me
 
 - 🎓 Computer Science student
 - 🤖 Working towards becoming an AI Engineer
-- 🌱 Currently learning Python, C, SQL, DSA, and Git/GitHub
-- 🧩 Interested in problem-solving, AI/ML, and useful software projects
+- 🌱 Currently learning Python, C, SQL and Data Structures & Algorithms
+- 🧠 Interested in problem-solving, software development and AI/ML
+- 🛠️ I believe in learning through practical projects.
 
-🧰 Languages & Tools
+🧰 Tech Stack
 
-- Python
-- C
-- SQL
-- Git and GitHub
+"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+"C" (https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+"SQL" (https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
+"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-🚀 Projects
+🚀 My Projects
 
-QR Code Generator
+"My Beginner-Level Projects" (https://github.com/ayyankhan-cmyk/My-beginner-level-projects)
 
-A Python project that accepts text, generates a QR code, and saves the image to device storage.
+A collection of Python projects created while strengthening my programming fundamentals.
 
-Tech: Python, qrcode
+- 🎮 Mobile Dodge Game: Collision detection, scoring and random enemy movement using Pygame.
+- 🍽️ Restaurant Order Manager: Menu management, order processing, billing, tax calculation and file handling.
 
-📚 Currently Working On
+📚 Currently Learning
 
-- Improving programming fundamentals
-- Practising Data Structures and Algorithms
-- Learning SQL and databases
-- Exploring AI and Machine Learning foundations
+- Data Structures & Algorithms
+- Python and C problem-solving
+- SQL and database fundamentals
+- Artificial Intelligence and Machine Learning foundations
+
+📊 GitHub Statistics
+
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=ayyankhan-cmyk&show_icons=true&hide_border=true&rank_icon=github)
+
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=ayyankhan-cmyk&layout=compact&hide_border=true)
 
 ---
 
-Learn. Build. Debug. Repeat.
+My Developer Philosophy
 
-Always learning, always improving.
+Learn → Build → Debug → Improve → Repeat
+
+Thanks for visiting my profile! 🚀
