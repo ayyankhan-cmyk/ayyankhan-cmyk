@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**ayyankhan-cmyk/ayyankhan-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hey, I'm Ayyan 👋
 
-Here are some ideas to get you started:
+Computer Science Student | Aspiring AI Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ..
--->
+Learning by building, practising, and solving problems.
+
+👨‍💻 About Me
+
+- 🎓 Computer Science student
+- 🤖 Working towards becoming an AI Engineer
+- 🌱 Currently learning Python, C, SQL, DSA, and Git/GitHub
+- 🧩 Interested in problem-solving, AI/ML, and useful software projects
+
+🧰 Languages & Tools
+
+- Python
+- C
+- SQL
+- Git and GitHub
+
+🚀 Projects
+
+QR Code Generator
+
+A Python project that accepts text, generates a QR code, and saves the image to device storage.
+
+Tech: Python, qrcode
+
+📚 Currently Working On
+
+- Improving programming fundamentals
+- Practising Data Structures and Algorithms
+- Learning SQL and databases
+- Exploring AI and Machine Learning foundations
+
+---
+
+Learn. Build. Debug. Repeat.
+
+Always learning, always improving.
