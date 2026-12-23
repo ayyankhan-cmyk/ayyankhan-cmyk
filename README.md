@@ -36,7 +36,12 @@ Hey! I'm **Ayyan**, a Computer Science student working towards becoming an AI En
 
 </div>
 
-💎 Advance Featured Project
+
+
+
+💎 ADVANCE FEATURED PROJECT 
+
+
 
 🚀 Expense Tracker Pro
 
