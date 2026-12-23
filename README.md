@@ -37,43 +37,55 @@ Hey! I'm **Ayyan**, a Computer Science student working towards becoming an AI En
 </div>
 
 
+---
 
+<div align="center">🚀 ADVANCE FEATURED PROJECT
 
-💎 ADVANCE FEATURED PROJECT 
+💎 EXPENSE TRACKER PRO
 
-
-
-🚀 Expense Tracker Pro
+"A Modern Financial Management Application"
 
 Python · Kivy · JSON · AI-Assisted Development
 
-A modern financial management application built with Python and Kivy, featuring an animated interface and tools for managing personal income and expenses.
+""Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)" (https://python.org)
+""Kivy" (https://img.shields.io/badge/Kivy-181717?style=for-the-badge&logo=kivy&logoColor=white)" (https://kivy.org)
+""Status" (https://img.shields.io/badge/Status-Active_Development-8A2BE2?style=for-the-badge)" (https://github.com/ayyankhan-cmyk/Advanced-Projects)
 
-✨ Key Features
+</div>✨ About the Project
 
-- 📊 Interactive financial dashboard
-- 💰 Income tracking and management
-- 💸 Expense recording and management
-- 📜 Transaction history
-- 📈 Financial summaries
-- 🎨 Modern dark-themed GUI with animated floating elements
-- 💾 JSON-based data storage
+A feature-rich personal finance application designed with a modern graphical interface, animated visual elements and structured transaction management.
 
-🛠️ Technical Implementation
+⚡ Core Features
 
-- Python and Kivy for application development.
-- Object-oriented programming for UI components.
-- JSON for transaction data persistence.
-- Input validation and exception handling.
-- Animation scheduling using Kivy Clock.
+Feature| Description
+📊 Dashboard| Financial overview
+💰 Income Manager| Track income sources
+💸 Expense Manager| Record expenses
+📜 Transaction History| Review transactions
+📈 Financial Summary| View financial information
+🎨 Animated UI| Floating elements and modern design
+💾 Data Persistence| JSON-based storage
 
-🤖 AI-Assisted Development
+🧠 Engineering & AI Workflow
 
-Used AI tools as development assistants for architecture exploration, implementation, debugging and UI refinement, while reviewing and understanding the generated code.
+- Object-oriented application structure
+- Kivy-based graphical interface
+- Input validation and exception handling
+- Animation scheduling and UI updates
+- AI-assisted architecture exploration, coding and debugging
+- Human review, testing and code understanding
 
-📌 Project Repository: "Advanced-Projects" (https://github.com/ayyankhan-cmyk/Advanced-Projects)
+<div align="center">🔗 EXPLORE THE PROJECT
 
-Status: Active Development
+""View Repository" (https://img.shields.io/badge/VIEW_PROJECT-Advanced--Projects-6C5CE7?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/ayyankhan-cmyk/Advanced-Projects)
+
+</div>---
+
+
+
+
+
+
 ## 🚀 Featured Projects
 
 | Project | What it does |
