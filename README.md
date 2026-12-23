@@ -36,6 +36,39 @@ Hey! I'm **Ayyan**, a Computer Science student working towards becoming an AI En
 
 </div>
 
+💎 Advance Featured Project
+
+🚀 Expense Tracker Pro
+
+Python · Kivy · JSON · AI-Assisted Development
+
+A modern financial management application built with Python and Kivy, featuring an animated interface and tools for managing personal income and expenses.
+
+✨ Key Features
+
+- 📊 Interactive financial dashboard
+- 💰 Income tracking and management
+- 💸 Expense recording and management
+- 📜 Transaction history
+- 📈 Financial summaries
+- 🎨 Modern dark-themed GUI with animated floating elements
+- 💾 JSON-based data storage
+
+🛠️ Technical Implementation
+
+- Python and Kivy for application development.
+- Object-oriented programming for UI components.
+- JSON for transaction data persistence.
+- Input validation and exception handling.
+- Animation scheduling using Kivy Clock.
+
+🤖 AI-Assisted Development
+
+Used AI tools as development assistants for architecture exploration, implementation, debugging and UI refinement, while reviewing and understanding the generated code.
+
+📌 Project Repository: "Advanced-Projects" (https://github.com/ayyankhan-cmyk/Advanced-Projects)
+
+Status: Active Development
 ## 🚀 Featured Projects
 
 | Project | What it does |
