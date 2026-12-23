@@ -45,14 +45,13 @@ Hey! I'm **Ayyan**, a Computer Science student working towards becoming an AI En
 
 Modern Personal Finance Management Application
 
-"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-"Kivy" (https://img.shields.io/badge/Kivy-181717?style=for-the-badge&logo=kivy&logoColor=white)
-"JSON" (https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
-"Development" (https://img.shields.io/badge/Status-Active_Development-8A2BE2?style=for-the-badge)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python" width="45" alt="Python"/>
+  <img src="https://skillicons.dev/icons?i=kivy" width="45" alt="Kivy"/>
+  <img src="https://skillicons.dev/icons?i=json" width="45" alt="JSON"/>
+</p>📌 Overview
 
-📌 Overview
-
-A modern financial management application developed using Python and Kivy, combining transaction management, financial summaries and an animated graphical interface.
+A modern financial management application built using Python and Kivy, featuring an animated graphical interface and structured transaction management.
 
 ⚡ Core Features
 
@@ -64,44 +63,34 @@ A modern financial management application developed using Python and Kivy, combi
 - 🎨 Animated floating background elements
 - 💾 JSON-based data persistence
 
-🛠️ Technical Stack
+🛠️ Technical Implementation
 
-Technology| Implementation
-Python| Application logic
-Kivy| GUI development
-JSON| Data storage
-OOP| Reusable components
-Kivy Clock| Animation scheduling
-
-🧠 Engineering Highlights
-
-- Object-oriented application structure
-- Input validation and exception handling
-- Dynamic UI updates
-- Transaction data management
-- Animated graphical components
+- Python — Core application logic
+- Kivy — Graphical user interface
+- JSON — Transaction data storage
+- OOP — Reusable UI components
+- Kivy Clock — Animation scheduling
 
 🤖 AI-Assisted Development
 
-AI tools assisted with architecture exploration, code generation, debugging and UI refinement. Generated implementations were reviewed and tested during development.
+- AI-assisted architecture exploration
+- Code generation and refinement
+- Debugging and error analysis
+- Implementation review and testing
 
-🔮 Future Improvements
+🔮 Future Development
 
-- Financial analytics and charts
+- Interactive financial analytics
 - Monthly and yearly reports
 - Data export functionality
-- Advanced data visualization
 
-🔗 Project Repository
+🔗 EXPLORE PROJECT
 
-""Explore Project" (https://img.shields.io/badge/EXPLORE_PROJECT-6C5CE7?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/ayyankhan-cmyk/Advanced-Projects)
+"Expense Tracker Pro — Advanced Projects Repository" (https://github.com/ayyankhan-cmyk/Advanced-Projects)
 
 Status: Active Development
 
 ---
-
-
-
 
 
 
