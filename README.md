@@ -41,47 +41,60 @@ Hey! I'm **Ayyan**, a Computer Science student working towards becoming an AI En
 
 🚀 FEATURED PROJECT
 
-<div align="center">💎 EXPENSE TRACKER PRO
+💎 EXPENSE TRACKER PRO
 
-A Modern Financial Management Application
+Modern Personal Finance Management Application
 
-"Python" (https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-"Kivy" (https://img.shields.io/badge/Kivy-181717?style=flat-square&logo=kivy&logoColor=white)
-"JSON" (https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
+"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+"Kivy" (https://img.shields.io/badge/Kivy-181717?style=for-the-badge&logo=kivy&logoColor=white)
+"JSON" (https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+"Development" (https://img.shields.io/badge/Status-Active_Development-8A2BE2?style=for-the-badge)
 
-</div>✨ Overview
+📌 Overview
 
-A modern personal finance application built using Python and Kivy, featuring an animated graphical interface and structured income and expense management.
+A modern financial management application developed using Python and Kivy, combining transaction management, financial summaries and an animated graphical interface.
 
-⚡ Features
+⚡ Core Features
 
 - 📊 Interactive financial dashboard
-- 💰 Income tracking
-- 💸 Expense management
+- 💰 Income management
+- 💸 Expense tracking
 - 📜 Transaction history
 - 📈 Financial summaries
 - 🎨 Animated floating background elements
 - 💾 JSON-based data persistence
 
-🛠️ Technical Highlights
+🛠️ Technical Stack
 
 Technology| Implementation
-Python| Core application logic
+Python| Application logic
 Kivy| GUI development
 JSON| Data storage
-OOP| Reusable UI components
-Kivy Clock| UI animation scheduling
+OOP| Reusable components
+Kivy Clock| Animation scheduling
 
-🤖 AI-Assisted Engineering
+🧠 Engineering Highlights
 
-- AI-assisted architecture exploration
-- Code generation and refinement
-- Debugging and error analysis
-- Human review and implementation validation
+- Object-oriented application structure
+- Input validation and exception handling
+- Dynamic UI updates
+- Transaction data management
+- Animated graphical components
 
-🔗 Project
+🤖 AI-Assisted Development
 
-"EXPLORE EXPENSE TRACKER PRO →" (https://github.com/ayyankhan-cmyk/Advanced-Projects)
+AI tools assisted with architecture exploration, code generation, debugging and UI refinement. Generated implementations were reviewed and tested during development.
+
+🔮 Future Improvements
+
+- Financial analytics and charts
+- Monthly and yearly reports
+- Data export functionality
+- Advanced data visualization
+
+🔗 Project Repository
+
+""Explore Project" (https://img.shields.io/badge/EXPLORE_PROJECT-6C5CE7?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/ayyankhan-cmyk/Advanced-Projects)
 
 Status: Active Development
 
