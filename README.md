@@ -39,7 +39,7 @@ Hey! I'm **Ayyan**, a Computer Science student working towards becoming an AI En
 
 ---
 
-🚀 FEATURED PROJECT
+🚀 ADVANCE FEATURED PROJECT
 
 💎 EXPENSE TRACKER PRO
 
