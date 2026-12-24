@@ -74,7 +74,6 @@ A modern financial management application built using Python and Kivy, featuring
 🤖 AI-Assisted Development
 
 - AI-assisted architecture exploration
-- Code generation and refinement
 - Debugging and error analysis
 - Implementation review and testing
 
