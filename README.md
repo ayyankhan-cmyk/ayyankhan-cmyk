@@ -1,153 +1,81 @@
-<div align="center">
+👨‍💻 Ayyan Khan
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=200&section=header&text=AYYAN%20KHAN&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20AI%20Engineer%20%7C%20Developer%20%7C%20Problem%20Solver&descAlignY=60&descSize=16" width="100%" />
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=180&section=header&text=AYYAN%20KHAN&fontSize=45&fontColor=ffffff" width="100%" />Aspiring AI Engineer | Developer | Problem Solver
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Aspiring+AI+Engineer;Python+%7C+C+%7C+SQL+%7C+DSA;Learning+by+Building+Real+Projects" alt="Typing animation" />
-</a>
+Python • C • SQL • DSA • Artificial Intelligence
 
-<br/>
+</div>---
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayyankhan-cmyk)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)](https://en.cppreference.com/w/c)
+👨‍💻 About Me
 
-</div>
+I'm a Computer Science student working towards becoming an AI Engineer.
 
----
-
-## 👨‍💻 About Me
-
-Hey! I'm **Ayyan**, a Computer Science student working towards becoming an AI Engineer.
-
-- 🎓 Exploring computer science and software development.
 - 🤖 Interested in Artificial Intelligence and Machine Learning.
 - 🐍 Learning Python, C, SQL and Data Structures & Algorithms.
 - 🛠️ Building practical projects to strengthen my skills.
-- 🧩 Enjoy solving problems and understanding how things work.
+- 🧩 Enjoy solving programming problems and learning new technologies.
 
-> I believe in learning by building, making mistakes, and improving every day.
+«Learn by building, make mistakes, debug, and improve.»
 
-## 🧰 Tech Stack
+🧰 Tech Stack
 
-<div align="center">
+<div align="center"><img src="https://skillicons.dev/icons?i=python,c,cpp,git,github,mysql,flask,vscode&theme=dark" /></div>---
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,git,github,mysql,flask,vscode&theme=dark" alt="Technology stack" />
+🚀 Featured Project
 
-</div>
+💎 Expense Tracker Pro
 
+A personal finance management application built using Python and Kivy, featuring an animated interface and transaction management.
 
----
-
-🚀 ADVANCE FEATURED PROJECT
-
-💎 EXPENSE TRACKER PRO
-
-Modern Personal Finance Management Application
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python" width="45" alt="Python"/>
-  <img src="https://skillicons.dev/icons?i=kivy" width="45" alt="Kivy"/>
-  <img src="https://skillicons.dev/icons?i=json" width="45" alt="JSON"/>
-</p>📌 Overview
-
-A modern financial management application built using Python and Kivy, featuring an animated graphical interface and structured transaction management.
-
-⚡ Core Features
+✨ Features
 
 - 📊 Interactive financial dashboard
 - 💰 Income management
 - 💸 Expense tracking
 - 📜 Transaction history
 - 📈 Financial summaries
-- 🎨 Animated floating background elements
-- 💾 JSON-based data persistence
+- 🎨 Animated floating background
+- 💾 JSON-based data storage
 
-🛠️ Technical Implementation
+🛠️ Technologies
 
-- Python — Core application logic
-- Kivy — Graphical user interface
-- JSON — Transaction data storage
-- OOP — Reusable UI components
-- Kivy Clock — Animation scheduling
+Python | Kivy | JSON | OOP
 
-🤖 AI-Assisted Development
+📱 Android APK — v1.0.0
 
-- AI-assisted architecture exploration
-- Debugging and error analysis
-- Implementation review and testing
+""Download APK" (https://img.shields.io/badge/Download-Android%20APK-success?style=for-the-badge&logo=android)" (https://github.com/ayyankhan-cmyk/Advanced-Projects/releases/download/v1.0.0/expensetrackpro-1.0-arm64-v8a-debug.apk)
 
-🔮 Future Development
+"View GitHub Release" (https://github.com/ayyankhan-cmyk/Advanced-Projects/releases/tag/v1.0.0)
 
-- Interactive financial analytics
-- Monthly and yearly reports
-- Data export functionality
-
-🔗 EXPLORE PROJECT
-
-"Expense Tracker Pro — Advanced Projects Repository" (https://github.com/ayyankhan-cmyk/Advanced-Projects)
-
-Status: Active Development
+"Explore Source Code" (https://github.com/ayyankhan-cmyk/Advanced-Projects)
 
 ---
 
+🚀 Other Projects
 
+Project| Description
+🎮 Mobile Dodge Game| Pygame game with movement and collision detection
+🍽️ Restaurant Order Manager| Menu, orders and billing management
+🌦️ Weather App| Python weather application
+🤖 Resume Analyzer| Flask-based resume analysis project
 
+📂 "Explore Beginner Projects" (https://github.com/ayyankhan-cmyk/My-beginner-level-projects)
 
+---
 
+📊 GitHub Statistics
 
-
-
-## 🚀 Featured Projects
-
-| Project | What it does |
-|---|---|
-| 🎮 **Mobile Dodge Game** | A Pygame project featuring movement, collision detection and scoring. |
-| 🍽️ **Restaurant Order Manager** | Handles menu items, orders, billing and file storage. |
-| 🌦️ **Weather App** | A Python weather application using a weather API. |
-| 🤖 **Resume Analyzer** | A Flask-based project exploring resume analysis and keyword matching. |
-
-📂 **[Explore all my beginner projects](https://github.com/ayyankhan-cmyk/My-beginner-level-projects)**
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ayyankhan-cmyk&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayyankhan-cmyk&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=ayyankhan-cmyk&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ayyankhan-cmyk/ayyankhan-cmyk/output/github-contribution-grid-snake.svg" alt="Animated contribution snake" width="100%" />
-
-</div>
-
-## 🎯 Currently Learning
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=ayyankhan-cmyk&show_icons=true&theme=tokyonight&hide_border=true" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayyankhan-cmyk&layout=compact&theme=tokyonight&hide_border=true" /><img src="https://streak-stats.demolab.com?user=ayyankhan-cmyk&theme=tokyonight&hide_border=true" /></div>🎯 Currently Learning
 
 - Data Structures & Algorithms
-- Python and C problem-solving
-- SQL and database fundamentals
-- Artificial Intelligence and Machine Learning foundations
+- Python problem-solving
+- SQL and databases
+- Artificial Intelligence and Machine Learning
 
 ---
 
-<div align="center">
+<div align="center">💡 Learn → Build → Debug → Improve → Repeat
 
-### 💡 My Developer Philosophy
-
-**Learn → Build → Debug → Improve → Repeat**
-
-Thanks for visiting my profile!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,50:243B55,100:141E30&height=100&section=footer" width="100%" />
+Thanks for visiting my profile! 🚀
 
 </div>
