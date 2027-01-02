@@ -22,34 +22,52 @@ I'm a Computer Science student working towards becoming an AI Engineer.
 <div align="center"><img src="https://skillicons.dev/icons?i=python,c,cpp,git,github,mysql,flask,vscode&theme=dark" /></div>---
 
 🚀 Featured Project
-
-💎 Expense Tracker Pro
-
-A personal finance management application built using Python and Kivy, featuring an animated interface and transaction management.
-
-✨ Features
-
-- 📊 Interactive financial dashboard
-- 💰 Income management
-- 💸 Expense tracking
-- 📜 Transaction history
-- 📈 Financial summaries
-- 🎨 Animated floating background
-- 💾 JSON-based data storage
-
-🛠️ Technologies
-
-Python | Kivy | JSON | OOP
-
-📱 Android APK — v1.0.0
-
-""Download APK" (https://img.shields.io/badge/Download-Android%20APK-success?style=for-the-badge&logo=android)" (https://github.com/ayyankhan-cmyk/Advanced-Projects/releases/download/v1.0.0/expensetrackpro-1.0-arm64-v8a-debug.apk)
-
-"View GitHub Release" (https://github.com/ayyankhan-cmyk/Advanced-Projects/releases/tag/v1.0.0)
-
-"Explore Source Code" (https://github.com/ayyankhan-cmyk/Advanced-Projects)
-
 ---
+
+<div align="center">💎 EXPENSE TRACKER PRO
+
+🚀 A Modern Personal Finance Management Application
+
+Track Income • Manage Expenses • Understand Your Finances
+
+""Android APK" (https://img.shields.io/badge/ANDROID-Download%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)" (https://github.com/ayyankhan-cmyk/Advanced-Projects/releases/download/v1.0.0/expensetrackpro-1.0-arm64-v8a-debug.apk)
+
+""Python" (https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)" (https://www.python.org/)
+""Kivy" (https://img.shields.io/badge/Kivy-Framework-4B8BBE?style=flat-square)" (https://kivy.org/)
+""Platform" (https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android)" (https://www.android.com/)
+
+</div>🌟 Project Overview
+
+Expense Tracker Pro is a Python-powered personal finance application designed to make income and expense management simple and organized.
+
+Featuring a modern graphical interface, animated background elements, and transaction management, the application provides a convenient way to monitor personal financial activity.
+
+⚡ Key Features
+
+Feature| Description
+📊 Dashboard| Interactive financial overview
+💰 Income Tracking| Manage income entries
+💸 Expense Tracking| Record and organize expenses
+📜 Transaction History| Review recorded transactions
+📈 Financial Summary| View financial totals
+🎨 Animated UI| Floating animated background
+💾 Data Storage| JSON-based persistence
+
+🛠️ Tech Stack
+
+- Python — Application logic
+- Kivy — Graphical user interface
+- JSON — Data storage
+- OOP — Structured application design
+
+📱 Android Release
+
+<badge>Version 1.0.0</badge>
+
+"⬇️ DOWNLOAD EXPENSE TRACKER PRO" (https://github.com/ayyankhan-cmyk/Advanced-Projects/releases/download/v1.0.0/expensetrackpro-1.0-arm64-v8a-debug.apk)
+
+"View Release Details" (https://github.com/ayyankhan-cmyk/Advanced-Projects/releases/tag/v1.0.0) · "Explore Source Code" (https://github.com/ayyankhan-cmyk/Advanced-Projects)
+
 
 🚀 Other Projects
 
