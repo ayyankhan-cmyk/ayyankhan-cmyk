@@ -52,7 +52,8 @@ My approach is simple: understand the fundamentals, experiment with ideas, build
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </div>
 </div>
-
+----
+</div>
 
 03 / FLAGSHIP ENGINEERING PROJECT
 
@@ -155,35 +156,15 @@ A Flask-based application exploring resume analysis and keyword matching to orga
 
 "EXPLORE PROJECT →" (https://github.com/ayyankhan-cmyk/My-beginner-level-projects)
 
----
+----
 
-05 / PROBLEM SOLVING & DSA
-
-Currently strengthening programming fundamentals through structured problem-solving.
-
-Primary language: Python
-
-Areas of practice:
-
-- Arrays and strings
-- Hash maps and sets
-- Two pointers
-- Sliding window
-- Binary search
-- Stack and linked lists
-- Recursion and dynamic programming
-
-<div align="center">""LeetCode" (https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)" (https://leetcode.com/)
-
-</div>---
-
-06 / GITHUB ANALYTICS
+05 / GITHUB ANALYTICS
 
 <div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=ayyankhan-cmyk&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayyankhan-cmyk&layout=compact&theme=tokyonight&hide_border=true" /><br/><br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=ayyankhan-cmyk&theme=tokyonight&hide_border=true" /></div>---
 
-07 / CURRENT DEVELOPMENT DIRECTION
+06 / CURRENT DEVELOPMENT DIRECTION
 
 Area| Current focus
 Python| Programming and application development
@@ -194,7 +175,7 @@ Git & GitHub| Version control and project portfolios
 
 ---
 
-08 / THE ENGINEERING MINDSET
+07 / THE ENGINEERING MINDSET
 
 <div align="center">THINK DEEPLY. BUILD PRACTICALLY. IMPROVE CONSTANTLY.
 
