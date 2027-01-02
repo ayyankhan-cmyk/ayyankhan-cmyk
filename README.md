@@ -2,16 +2,24 @@
   AYAN KHAN | DEVELOPER PORTFOLIO
   GitHub Profile README
 --><div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1020&height=230&section=header&text=AYYAN%20KHAN&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=14&descColor=8B9BB4&descAlignY=65" /><br/>"COMPUTER SCIENCE STUDENT" · "ASPIRING AI ENGINEER"
+COMPUTER SCIENCE STUDENT · ASPIRING AI ENGINEER
 
 Building. Experimenting. Engineering. Improving.
 
-<br/>""GitHub" (https://img.shields.io/badge/GitHub-Profile-FFFFFF?style=flat-square&logo=github&logoColor=black)" (https://github.com/ayyankhan-cmyk)
-""Python" (https://img.shields.io/badge/Python-Developer-3776AB?style=flat-square&logo=python&logoColor=white)" (https://python.org)
-""Projects" (https://img.shields.io/badge/Focus-Real%20World%20Projects-8B5CF6?style=flat-square)" (https://github.com/ayyankhan-cmyk?tab=repositories)
-
-</div>---
+<p align="center">
+  <a href="https://github.com/ayyankhan-cmyk">
+    <img src="https://img.shields.io/badge/GitHub-Profile-FFFFFF?style=flat-square&logo=github&logoColor=black" alt="GitHub Profile"/>
+  </a>
+  <a href="https://python.org">
+    <img src="https://img.shields.io/badge/Python-Developer-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python Developer"/>
+  </a>
+  <a href="https://github.com/ayyankhan-cmyk?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-Projects-8B5CF6?style=flat-square&logo=github&logoColor=white" alt="Explore Projects"/>
+  </a>
+</p>---
 
 01 / THE DEVELOPER
+
 
 I'm a Computer Science student interested in building software, understanding systems, and exploring the possibilities of Artificial Intelligence.
 
@@ -192,5 +200,15 @@ Git & GitHub| Version control and project portfolios
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0B1020&height=110&section=footer&text=LEARN%20%E2%86%92%20BUILD%20%E2%86%92%20DEBUG%20%E2%86%92%20EVOLVE&fontSize=19&fontColor=FFFFFF&fontAlignY=55" width="100%" />Thanks for exploring my work.
 
 "GitHub Profile" (https://github.com/ayyankhan-cmyk) · "All Repositories" (https://github.com/ayyankhan-cmyk?tab=repositories)
+
+---
+
+---
+
+07 / CONTRIBUTION ACTIVITY
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ayyankhan-cmyk/ayyankhan-cmyk/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%"/>
+</p>
 
 </div>
